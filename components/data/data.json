@@ -1,0 +1,653 @@
+{
+  "common": {
+    "Header": {
+      "logo_text": "TimeVera Watches & Jewellery",
+      "logo": "/logo/logo.png",
+      "top_bar": {
+        "address": "123 Education Lane, New York, NY 10001",
+        "hours": "Mon - Sat: 10:00 AM - 7:00 PM",
+        "phone": "+100000000000",
+        "phone_href": "tel:+100000000000",
+        "email": "info@xyz.com",
+        "email_href": "mailto:info@xyz.com"
+      },
+      "links": [
+        {
+          "name": "Home",
+          "href": "#home"
+        },
+        {
+          "name": "About",
+          "href": "#about"
+        },
+        {
+          "name": "Collections",
+          "href": "#services"
+        },
+        {
+          "name": "Why Choose Us",
+          "href": "#why-choose-us"
+        },
+        {
+          "name": "Team",
+          "href": "#team"
+        },
+        {
+          "name": "Process",
+          "href": "#process"
+        },
+        {
+          "name": "Testimonials",
+          "href": "#testimonials"
+        },
+        {
+          "name": "FAQ",
+          "href": "#faq"
+        }
+      ],
+      "button_text": "Contact Us",
+      "button_href": "#contact",
+      "phone": "+100000000000",
+      "phone_href": "tel:+100000000000",
+      "menu_toggle_aria": "Toggle navigation menu",
+      "close_menu_aria": "Close navigation menu"
+    },
+    "Footer": {
+      "logo_text": "TimeVera Watches & Jewellery",
+      "logo": "/logo/logo.png",
+      "description": "Timeless haute horlogerie and GIA-certified fine jewellery curated for discerning collectors across Geneva and New York.",
+      "quick_links_title": "Salon Navigation",
+      "contact_title": "Private Salon",
+      "address": "123 Education Lane, New York, NY 10001",
+      "phone": "+100000000000",
+      "phone_href": "tel:+100000000000",
+      "email": "info@xyz.com",
+      "email_href": "mailto:info@xyz.com",
+      "hours": "Mon - Sat: 10:00 AM - 7:00 PM EST",
+      "certification_badge": "COSC & GIA Authenticated Provenance",
+      "links": [
+        {
+          "name": "Home",
+          "href": "#home"
+        },
+        {
+          "name": "About",
+          "href": "#about"
+        },
+        {
+          "name": "Collections",
+          "href": "#services"
+        },
+        {
+          "name": "Why Choose Us",
+          "href": "#why-choose-us"
+        },
+        {
+          "name": "Team",
+          "href": "#team"
+        },
+        {
+          "name": "Process",
+          "href": "#process"
+        },
+        {
+          "name": "Testimonials",
+          "href": "#testimonials"
+        },
+        {
+          "name": "Contact Us",
+          "href": "#contact"
+        },
+        {
+          "name": "FAQ",
+          "href": "#faq"
+        }
+      ],
+      "support_title": "Maison Policies",
+      "support_links": [
+        {
+          "name": "Provenance Guarantee",
+          "href": "#why-choose-us"
+        },
+        {
+          "name": "Calibre Servicing",
+          "href": "#services"
+        },
+        {
+          "name": "Collector Inquiries",
+          "href": "#contact"
+        },
+        {
+          "name": "Frequently Asked Questions",
+          "href": "#faq"
+        }
+      ],
+      "socials": [
+        {
+          "name": "Instagram",
+          "href": "https://www.instagram.com"
+        },
+        {
+          "name": "Facebook",
+          "href": "https://www.facebook.com"
+        },
+        {
+          "name": "LinkedIn",
+          "href": "https://www.linkedin.com"
+        },
+        {
+          "name": "YouTube",
+          "href": "https://www.youtube.com"
+        }
+      ],
+      "copyright": "Copyright © 2026. All rights reserved. Powered by",
+      "powered_by": {
+        "name": "Lestow",
+        "href": "https://lestow.com/"
+      }
+    },
+    "BackToTop": {
+      "aria_label": "Back to top"
+    }
+  },
+  "categories": {
+    "Luxury": {
+      "templateComponents": {
+        "template-1": {
+          "pages": {
+            "home": {
+              "title": "Home",
+              "pageName": "Home",
+              "metadata": {
+                "title": "TimeVera | Timeless Mechanical Watches & Fine Jewellery",
+                "description": "Discover TimeVera Swiss mechanical chronographs, bespoke diamond jewellery, master calibre restoration, and private salon viewings."
+              },
+              "components": [
+                {
+                  "key": "HeroSection",
+                  "component": "Hero"
+                },
+                {
+                  "key": "AboutSection",
+                  "component": "About"
+                },
+                {
+                  "key": "ServicesSection",
+                  "component": "Services"
+                },
+                {
+                  "key": "WhyChooseSection",
+                  "component": "WhyChooseUs"
+                },
+                {
+                  "key": "TeamSection",
+                  "component": "Team"
+                },
+                {
+                  "key": "ProcessSection",
+                  "component": "Process"
+                },
+                {
+                  "key": "TestimonialsSection",
+                  "component": "Testimonials"
+                },
+                {
+                  "key": "ContactSection",
+                  "component": "Contact"
+                },
+                {
+                  "key": "FaqSection",
+                  "component": "Faq"
+                }
+              ]
+            }
+          },
+          "sections": {
+            "hero": {
+              "id": "home",
+              "title_start": "TIMELESS",
+              "title_end": "ON THE WRIST",
+              "description": "Curated mechanical timepieces and GIA-certified diamond jewellery crafted with Swiss precision and insured to your door.",
+              "primary_button_text": "Explore Pieces",
+              "primary_button_href": "#services",
+              "secondary_button_text": "Contact Us",
+              "secondary_button_href": "#contact",
+              "autoplay_ms": 4500,
+              "prev_aria": "Previous featured piece",
+              "next_aria": "Next featured piece",
+              "pause_aria": "Pause slide",
+              "play_aria": "Play slide",
+              "houses": [
+                "GENÈVE",
+                "HOROLOGIUM",
+                "MAISON V",
+                "CHRONOS",
+                "DIAMANTÉ",
+                "ATELIER"
+              ],
+              "slides": [
+                {
+                  "id": "newline-chrono",
+                  "brand": "TimeVera Genève",
+                  "name": "Chronomètre Squelette 40",
+                  "specs": "40.0 mm · Openworked Calibre · Emerald-Cut Suite",
+                  "price": "$16,900",
+                  "cta_text": "View the piece",
+                  "cta_href": "#contact",
+                  "image": "/img/why-craftsmanship.webp",
+                  "image_alt": "Openworked gold mechanical timepiece alongside emerald-cut diamond necklace",
+                  "dial_inset_image": "/img/service-watches.webp",
+                  "dial_inset_alt": "Close-up of rose-gold automatic tourbillon wristwatch dial"
+                },
+                {
+                  "id": "tourbillon-rose",
+                  "brand": "Horologium Atelier",
+                  "name": "Heritage Gold Chronographs",
+                  "specs": "18k Yellow Gold · Vintage Calibre · Collector Tray",
+                  "price": "$24,800",
+                  "cta_text": "View the piece",
+                  "cta_href": "#contact",
+                  "image": "/img/service-estate.webp",
+                  "image_alt": "Rare 18k yellow gold chronograph watches with sapphire and diamond rings",
+                  "dial_inset_image": "/img/service-restoration.webp",
+                  "dial_inset_alt": "Macro detail of antique gold watch movement gears"
+                },
+                {
+                  "id": "riviere-solitaire",
+                  "brand": "Maison Diamanté",
+                  "name": "Bespoke Pavé & Solitaire",
+                  "specs": "D-Flawless GIA · 18k Gold & Platinum · Hand-Set",
+                  "price": "$18,900",
+                  "cta_text": "View the piece",
+                  "cta_href": "#contact",
+                  "image": "/img/about-jeweller.webp",
+                  "image_alt": "Master jeweller hand-setting brilliant diamonds into 18k yellow gold",
+                  "dial_inset_image": "/img/service-bridal.webp",
+                  "dial_inset_alt": "Solitaire oval diamond rings inside presentation box"
+                }
+              ]
+            },
+            "about": {
+              "id": "about",
+              "eyebrow": "About Us",
+              "title": "Newline Craft &",
+              "title_highlight": "Horological Heritage",
+              "description": "Founded by master watchmakers and GIA gem-setters, TimeVera curates collectible automatic watches and bespoke 18k gold jewellery engineered to mark life's enduring milestones.",
+              "experience_years": "52+",
+              "experience_text": "Years of Horological & Fine Jewellery Mastery",
+              "image_primary": "/img/about-watchmaker.webp",
+              "image_primary_alt": "Master Swiss watchmaker inspecting a gold mechanical movement",
+              "image_secondary": "/img/about-jeweller.webp",
+              "image_secondary_alt": "Master jeweller setting brilliant-cut diamonds in 18k gold",
+              "specs": [
+                {
+                  "label": "Calibre",
+                  "value": "Automatic COSC"
+                },
+                {
+                  "label": "Precious Metal",
+                  "value": "18k Gold & Platinum"
+                }
+              ],
+              "checklist": [
+                "Swiss-Trained Horologists",
+                "GIA-Graded Diamonds",
+                "Bespoke 18k Casting",
+                "Armored Global Concierge"
+              ],
+              "action_button_text": "Meet Our Artisans",
+              "action_button_href": "#team",
+              "trust_stat_title": "Geneva & New York",
+              "trust_stat_subtitle": "Private Collector Vaults"
+            },
+            "services": {
+              "id": "services",
+              "eyebrow": "Curated Collections",
+              "title": "Shop By House &",
+              "title_highlight": "Fine Jewellery",
+              "subtitle": "From grand-complication tourbillons to bespoke solitaire bridal commissions, discover creations chosen for rarity, symmetry, and lifelong precision.",
+              "cta_text": "Request Private Portfolio",
+              "cta_href": "#contact",
+              "autoplay_ms": 4000,
+              "prev_aria": "Previous collection",
+              "next_aria": "Next collection",
+              "items": [
+                {
+                  "id": "haute-horlogerie",
+                  "number": "I",
+                  "tag": "Swiss Calibres",
+                  "icon": "watch",
+                  "title": "Haute Horlogerie Watches",
+                  "description": "Limited-production automatic chronographs, perpetual calendars, and tourbillons cased in 18k gold and platinum.",
+                  "image": "/img/service-watches.webp",
+                  "link_text": "Inquire Collection",
+                  "link_href": "#contact"
+                },
+                {
+                  "id": "high-jewellery",
+                  "number": "II",
+                  "tag": "Fine Diamonds",
+                  "icon": "gem",
+                  "title": "High Jewellery & Necklaces",
+                  "description": "Graduated riviere necklaces, emerald-cut drop earrings, and couture diamond suites graded D-to-F flawless.",
+                  "image": "/img/service-diamonds.webp",
+                  "link_text": "View Atelier Sets",
+                  "link_href": "#contact"
+                },
+                {
+                  "id": "bespoke-bridal",
+                  "number": "III",
+                  "tag": "Bridal Salon",
+                  "icon": "sparkles",
+                  "title": "Bespoke Engagement & Bridal",
+                  "description": "Hand-forged platinum and champagne gold solitaire rings custom sculpted around your certified diamond.",
+                  "image": "/img/service-bridal.webp",
+                  "link_text": "Design Your Ring",
+                  "link_href": "#contact"
+                },
+                {
+                  "id": "calibre-restoration",
+                  "number": "IV",
+                  "tag": "Watch Atelier",
+                  "icon": "settings",
+                  "title": "Movement Servicing & Restoration",
+                  "description": "Ultrasonic disassembly, six-position regulation, and heirloom pocket watch restoration inside cleanroom labs.",
+                  "image": "/img/service-restoration.webp",
+                  "link_text": "Book Service",
+                  "link_href": "#contact"
+                },
+                {
+                  "id": "estate-timepieces",
+                  "number": "V",
+                  "tag": "Vault Editions",
+                  "icon": "history",
+                  "title": "Estate & Vintage Rarities",
+                  "description": "Collectible mid-century chronographs and archival gemstone brooches vetted for original dials and hallmarks.",
+                  "image": "/img/service-estate.webp",
+                  "link_text": "Explore Vault",
+                  "link_href": "#contact"
+                },
+                {
+                  "id": "private-curation",
+                  "number": "VI",
+                  "tag": "VIP Concierge",
+                  "icon": "crown",
+                  "title": "Private Collector Advisory",
+                  "description": "Confidential portfolio sourcing, auction representation, and insured armored doorstep delivery worldwide.",
+                  "image": "/img/service-vault.webp",
+                  "link_text": "Schedule Salon",
+                  "link_href": "#contact"
+                }
+              ]
+            },
+            "why_choose_us": {
+              "id": "why-choose-us",
+              "eyebrow": "Why Choose Us",
+              "title": "Made To Be Worn,",
+              "title_highlight": "Built To Endure",
+              "subtitle": "Every timepiece and jewel entering our salon completes exhaustive micro-inspection before carrying the TimeVera seal.",
+              "image": "/img/why-craftsmanship.webp",
+              "image_alt": "Skeletonized gold mechanical wristwatch alongside certified emerald-cut diamonds",
+              "showcase_badge": "Guaranteed Provenance",
+              "items": [
+                {
+                  "badge": "01 • Chronometry",
+                  "icon": "watch",
+                  "title": "72-Hour Timing Certification",
+                  "description": "Every mechanical timepiece is amplitude-tested across six positional orientations for chronometric discipline.",
+                  "guarantee_text": "Includes signed timing certificate & 5-year mechanical warranty",
+                  "image": "/img/why-craftsmanship.webp",
+                  "image_alt": "Openworked gold mechanical timepiece tested for chronometric precision"
+                },
+                {
+                  "badge": "02 • Gemology",
+                  "icon": "gem",
+                  "title": "Unmatched Diamond Cut & Fire",
+                  "description": "Our master gemologists accept less than 2% of rough stones, prioritizing Triple-Excellent symmetry.",
+                  "guarantee_text": "Micro-laser inscribed GIA dossier accompanies every centerpiece",
+                  "image": "/img/service-diamonds.webp",
+                  "image_alt": "GIA-certified flawless diamond necklace and matching earrings"
+                },
+                {
+                  "badge": "03 • Artisanship",
+                  "icon": "award",
+                  "title": "Microscope Hand-Setting",
+                  "description": "Pavé and invisible mountings are executed under stereo microscopes to minimize precious metal visibility.",
+                  "guarantee_text": "Complimentary annual prong inspection & ultrasonic refinement",
+                  "image": "/img/about-jeweller.webp",
+                  "image_alt": "Master jeweller hand-setting diamonds into 18k gold with precision tweezers"
+                },
+                {
+                  "badge": "04 • Security",
+                  "icon": "shield",
+                  "title": "Armored Insured Dispatch",
+                  "description": "Discreet bonded courier delivery with full Lloyd's transit underwriting direct to your residence or vault.",
+                  "guarantee_text": "100% insured door-to-door signature handover worldwide",
+                  "image": "/img/service-vault.webp",
+                  "image_alt": "Private vault lounge watch roll and presentation box prepared for insured dispatch"
+                }
+              ]
+            },
+            "team": {
+              "id": "team",
+              "eyebrow": "Team",
+              "title": "Specialists Behind",
+              "title_highlight": "Every Creation",
+              "subtitle": "Meet the accredited horologists, GIA gemologists, and bespoke designers guiding every TimeVera acquisition.",
+              "autoplay_ms": 3800,
+              "prev_aria": "Previous artisan",
+              "next_aria": "Next artisan",
+              "members": [
+                {
+                  "name": "Henri Laurent",
+                  "role": "Master Watchmaker",
+                  "image": "/img/team-1.webp",
+                  "experience": "28 Years Exp.",
+                  "specialty": "Grand Complications & Tourbillons"
+                },
+                {
+                  "name": "Camille Vance",
+                  "role": "Head Gemologist (GIA)",
+                  "image": "/img/team-2.webp",
+                  "experience": "19 Years Exp.",
+                  "specialty": "Rare Fancy Diamonds & Sapphires"
+                },
+                {
+                  "name": "Julian Sterling",
+                  "role": "Bespoke Jewellery Director",
+                  "image": "/img/team-3.webp",
+                  "experience": "22 Years Exp.",
+                  "specialty": "Platinum Bridal & Couture Suites"
+                },
+                {
+                  "name": "Elena Rostova",
+                  "role": "Vintage & Estate Curator",
+                  "image": "/img/team-4.webp",
+                  "experience": "16 Years Exp.",
+                  "specialty": "Archival Dress Watches & Auctions"
+                }
+              ]
+            },
+            "process": {
+              "id": "process",
+              "eyebrow": "Bespoke Experience",
+              "title": "From Consultation to",
+              "title_highlight": "Heirloom Handover",
+              "subtitle": "Every bespoke ring commission and rare calibre acquisition unfolds across four private atelier milestones.",
+              "steps": [
+                {
+                  "step": "01",
+                  "icon": "compass",
+                  "title": "Private Reference Briefing",
+                  "description": "Consult one-on-one with our salon advisor in person or securely online to define desired references or diamond grades.",
+                  "tag": "Confidential Patron Dossier"
+                },
+                {
+                  "step": "02",
+                  "icon": "watch",
+                  "title": "Chronometric & Loupe Audit",
+                  "description": "Examine six-position timing results, movement macro imagery, and micro-inscribed GIA certificates before reservation.",
+                  "tag": "Verified Provenance Check"
+                },
+                {
+                  "step": "03",
+                  "icon": "gem",
+                  "title": "Master Sizing & Sculpting",
+                  "description": "Workshop horologists regulate gold bracelets and master setters finalize platinum prongs around your exact measurements.",
+                  "tag": "Geneva Workshop Precision"
+                },
+                {
+                  "step": "04",
+                  "icon": "sparkles",
+                  "title": "Armored Concierge Delivery",
+                  "description": "Receive your timepiece or jewel inside an engraved walnut travel trunk via fully insured bonded logistics.",
+                  "tag": "Worldwide Lloyd's Underwritten"
+                }
+              ]
+            },
+            "testimonials": {
+              "id": "testimonials",
+              "eyebrow": "Testimonials",
+              "title": "Trusted by Discerning",
+              "title_highlight": "Collectors",
+              "subtitle": "Private reflections from patrons who commissioned bespoke pieces and acquired rare calibres through TimeVera.",
+              "overall_rating": "4.9 / 5.0",
+              "reviews_count": "480+ Verified Patrons",
+              "prev_aria": "Previous wearer review",
+              "next_aria": "Next wearer review",
+              "autoplay_ms": 4200,
+              "items": [
+                {
+                  "quote": "TimeVera sourced an unpolished 18k gold chronograph I had sought for six years and restored its leather travel presentation case seamlessly.",
+                  "name": "Alexander Reid",
+                  "role": "Private Watch Collector, Zurich",
+                  "avatar": "/img/testimonial-1.webp",
+                  "rating": 5,
+                  "acquisition": "Heritage Chronograph Acquisition"
+                },
+                {
+                  "quote": "Camille guided us privately through dozens of D-flawless oval stones until our bespoke platinum engagement setting felt effortlessly balanced.",
+                  "name": "Victoria Chen",
+                  "role": "Architectural Partner, New York",
+                  "avatar": "/img/testimonial-2.webp",
+                  "rating": 5,
+                  "acquisition": "Bespoke Solitaire Commission"
+                },
+                {
+                  "quote": "Their annual watch servicing and cleanroom movement overhaul returned my grandfather's heirloom timepiece to chronometer accuracy.",
+                  "name": "Marcus Thorne",
+                  "role": "Managing Director, London",
+                  "avatar": "/img/testimonial-3.webp",
+                  "rating": 5,
+                  "acquisition": "Full Calibre Conservation"
+                },
+                {
+                  "quote": "From private vault viewings to Lloyd's insured courier delivery, acquiring a signed Art Deco emerald brooch felt effortless and discreet.",
+                  "name": "Claire Beaumont",
+                  "role": "Fine Art Advisor, Geneva",
+                  "avatar": "/img/service-estate.webp",
+                  "rating": 5,
+                  "acquisition": "Estate High Jewellery Acquisition"
+                }
+              ]
+            },
+            "contact": {
+              "id": "contact",
+              "eyebrow": "Contact Us",
+              "title": "Reserve a Private",
+              "title_highlight": "Salon Viewing",
+              "subtitle": "Connect directly with our senior horologist or bridal concierge for discreet viewings, bespoke sketches, or watch servicing.",
+              "info": {
+                "image": "/img/service-vault.webp",
+                "image_alt": "TimeVera Private Vault Lounge salon",
+                "address_title": "Flagship Salon",
+                "address": "123 Education Lane, New York, NY 10001",
+                "hours_title": "Salon Hours",
+                "hours": "Mon - Sat: 10:00 AM - 7:00 PM EST",
+                "phone_title": "Concierge Desk",
+                "phone": "+100000000000",
+                "phone_href": "tel:+100000000000",
+                "email_title": "Direct Email",
+                "email": "info@xyz.com",
+                "email_href": "mailto:info@xyz.com",
+                "salon_badge": "Private Vault Lounge Available",
+                "guarantee_badge": "Strictly By Appointment & Walk-In Welcome"
+              },
+              "form": {
+                "form_title": "Request a Private Consultation",
+                "form_subtitle": "Share your preferred collection or commission inquiry and an accredited specialist will respond promptly.",
+                "services_label": "Area of Interest",
+                "services_placeholder": "Select Area of Interest *",
+                "services_options": [
+                  "Luxury Timepiece",
+                  "High Jewellery",
+                  "Bespoke Bridal",
+                  "Watch Servicing",
+                  "Estate Appraisal"
+                ],
+                "first_name_placeholder": "First Name *",
+                "last_name_placeholder": "Last Name *",
+                "phone_placeholder": "Phone Number *",
+                "email_placeholder": "Email Address *",
+                "subject_placeholder": "Preferred Reference / Inquiry Subject *",
+                "message_placeholder": "Tell us about the timepiece, gemstone, or occasion *",
+                "submit_button": "Schedule Private Viewing",
+                "submit_loading": "Reserving Concierge...",
+                "error_required": "Please complete all required fields before submitting your request.",
+                "success_title": "Private Inquiry Registered",
+                "success_message": "Thank you for contacting TimeVera. A dedicated horologist or gemologist will reach out within two business hours.",
+                "reset_button": "Send Another Request"
+              }
+            },
+            "faq": {
+              "id": "faq",
+              "eyebrow": "Atelier FAQ",
+              "title": "Questions on Provenance &",
+              "title_highlight": "Bespoke Care",
+              "subtitle": "Essential details regarding gemstone grading, mechanical warranty coverage, and private concierge acquisitions.",
+              "categories": [
+                "All Inquiries",
+                "Timepieces",
+                "Jewellery",
+                "Concierge"
+              ],
+              "support_box": {
+                "title": "Seek Tailored Sourcing Advice?",
+                "subtitle": "Speak directly with our senior horologist or head gemologist regarding specific references or loose diamonds.",
+                "button_text": "Contact Salon Concierge",
+                "button_href": "#contact"
+              },
+              "items": [
+                {
+                  "category": "Jewellery",
+                  "question": "Do all TimeVera diamonds include independent laboratory certification?",
+                  "answer": "Yes. Every solitaire diamond above 0.50 carats is accompanied by an original GIA dossier along with microscopic laser girdle verification confirming ethical origin."
+                },
+                {
+                  "category": "Timepieces",
+                  "question": "How long does a complete mechanical watch movement overhaul take?",
+                  "answer": "Standard automatic calibres complete full ultrasonic servicing and six-position regulation within 3 to 4 weeks; grand complications typically require 6 to 8 weeks."
+                },
+                {
+                  "category": "Jewellery",
+                  "question": "How far in advance should we begin a bespoke bridal ring commission?",
+                  "answer": "We recommend 4 to 6 weeks from initial diamond viewing to hand-forged platinum setting so our master setters can sculpt every claw specifically around your stone."
+                },
+                {
+                  "category": "Timepieces",
+                  "question": "Do estate and vintage watches carry a mechanical guarantee?",
+                  "answer": "Every archival timepiece undergoes full authentication, gasket replacement, and amplitude verification and includes TimeVera's 24-month mechanical warranty."
+                },
+                {
+                  "category": "Concierge",
+                  "question": "Is worldwide armored shipping fully insured prior to delivery?",
+                  "answer": "All domestic and international shipments travel via bonded armored logistics under comprehensive Lloyd's transit underwriting until signed receipt by you."
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}
