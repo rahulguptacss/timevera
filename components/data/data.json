@@ -320,7 +320,7 @@
                   "title": "Haute Horlogerie Watches",
                   "description": "Limited-production automatic chronographs, perpetual calendars, and tourbillons cased in 18k gold and platinum.",
                   "image": "/img/collection-tourbillon.webp",
-                  "link_text": "Inquire Collection",
+                  "link_text": "Book Service",
                   "link_href": "#contact"
                 },
                 {
@@ -331,7 +331,7 @@
                   "title": "Grand Feu Dress Watches",
                   "description": "Ultra-thin manual-wind dress references featuring hand-fired enamel dials and Geneva-striped bridges.",
                   "image": "/img/collection-dress.webp",
-                  "link_text": "Inquire Collection",
+                  "link_text": "Book Service",
                   "link_href": "#contact"
                 },
                 {
@@ -353,7 +353,7 @@
                   "title": "Estate & Vintage Watches",
                   "description": "Collectible mid-century chronographs and archival dress watches vetted for original dials, hands, and hallmarks.",
                   "image": "/img/collection-chronograph.webp",
-                  "link_text": "Explore Vault",
+                  "link_text": "Book Service",
                   "link_href": "#contact"
                 },
                 {
@@ -364,7 +364,18 @@
                   "title": "Private Collector Advisory",
                   "description": "Confidential watch portfolio sourcing, auction representation, and insured armored doorstep delivery worldwide.",
                   "image": "/img/collection-vault-roll.webp",
-                  "link_text": "Schedule Viewing",
+                  "link_text": "Book Service",
+                  "link_href": "#contact"
+                },
+                {
+                  "id": "perpetual-moonphase",
+                  "number": "VI",
+                  "tag": "Astronomical",
+                  "icon": "watch",
+                  "title": "Perpetual & Moonphase Editions",
+                  "description": "Astronomical perpetual calendars and precision moonphase calibres crafted in 18k rose gold and platinum.",
+                  "image": "/img/service-watches.webp",
+                  "link_text": "Book Service",
                   "link_href": "#contact"
                 }
               ]
@@ -380,7 +391,7 @@
               "showcase_badge": "Guaranteed Provenance",
               "items": [
                 {
-                  "badge": "01 • Chronometry",
+                  "badge": "Chronometry",
                   "icon": "watch",
                   "title": "72-Hour Timing Certification",
                   "description": "Every mechanical timepiece is amplitude-tested across six positional orientations for chronometric discipline.",
@@ -389,7 +400,7 @@
                   "image_alt": "TimeVera automatic mechanical timepiece tested for chronometric precision"
                 },
                 {
-                  "badge": "02 • Authenticity",
+                  "badge": "Authenticity",
                   "icon": "award",
                   "title": "Macro Movement Verification",
                   "description": "Every vintage and modern watch undergoes serial, bridge-engraving, and case-hallmark forensics.",
@@ -398,7 +409,7 @@
                   "image_alt": "Authenticated vintage gold chronograph watch under inspection"
                 },
                 {
-                  "badge": "03 • Conservation",
+                  "badge": "Conservation",
                   "icon": "shield",
                   "title": "Cleanroom Atelier Servicing",
                   "description": "Master watchmakers overhaul mechanical calibres using genuine Swiss parts while preserving original patina.",
@@ -407,7 +418,7 @@
                   "image_alt": "Watchmaker servicing mechanical watch movement gears under magnification"
                 },
                 {
-                  "badge": "04 • Security",
+                  "badge": "Security",
                   "icon": "shield",
                   "title": "Armored Insured Dispatch",
                   "description": "Discreet bonded courier delivery with full Lloyd's transit underwriting direct to your residence or vault.",

@@ -3,44 +3,16 @@
 import { useCallback, useEffect, useState } from "react";
 import Image from "next/image";
 import { motion, type PanInfo } from "framer-motion";
-import {
-  ArrowLeft,
-  ArrowRight,
-  ArrowUpRight,
-  Crown,
-  Gem,
-  History,
-  Settings,
-  Sparkles,
-  Watch,
-} from "lucide-react";
+import { ArrowLeft, ArrowRight, ArrowUpRight } from "lucide-react";
 import type { ServicesSectionData } from "../../types";
 
 const SLIDE_EASE = [0.22, 1, 0.36, 1] as const;
-
-function getCollectionIcon(icon: string) {
-  switch (icon.toLowerCase()) {
-    case "watch":
-      return <Watch className="w-4 h-4" />;
-    case "gem":
-      return <Gem className="w-4 h-4" />;
-    case "sparkles":
-      return <Sparkles className="w-4 h-4" />;
-    case "settings":
-      return <Settings className="w-4 h-4" />;
-    case "history":
-      return <History className="w-4 h-4" />;
-    case "crown":
-    default:
-      return <Crown className="w-4 h-4" />;
-  }
-}
 
 export default function Services({ data }: { data: ServicesSectionData }) {
   const items = data.items;
   const total = items.length;
 
-  const [cardsPerView, setCardsPerView] = useState(3);
+  const [cardsPerView, setCardsPerView] = useState(4);
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isPaused, setIsPaused] = useState(false);
 
@@ -51,7 +23,7 @@ export default function Services({ data }: { data: ServicesSectionData }) {
       } else if (window.innerWidth < 1024) {
         setCardsPerView(2);
       } else {
-        setCardsPerView(3);
+        setCardsPerView(4);
       }
     };
     updateViewport();
@@ -59,19 +31,33 @@ export default function Services({ data }: { data: ServicesSectionData }) {
     return () => window.removeEventListener("resize", updateViewport);
   }, []);
 
+  const [skipTransition, setSkipTransition] = useState(false);
+
   const shouldSlide = total > cardsPerView;
-  const maxIndex = shouldSlide ? Math.max(0, total - cardsPerView) : 0;
-  const clampedIndex = Math.min(currentIndex, maxIndex);
+  const loopItems = shouldSlide ? [...items, ...items] : items;
 
   const nextSlide = useCallback(() => {
     if (!shouldSlide) return;
-    setCurrentIndex((prev) => (prev >= maxIndex ? 0 : prev + 1));
-  }, [shouldSlide, maxIndex]);
+    setSkipTransition(false);
+    setCurrentIndex((prev) => prev + 1);
+  }, [shouldSlide]);
 
   const prevSlide = useCallback(() => {
     if (!shouldSlide) return;
-    setCurrentIndex((prev) => (prev <= 0 ? maxIndex : prev - 1));
-  }, [shouldSlide, maxIndex]);
+    if (currentIndex <= 0) {
+      setSkipTransition(true);
+      setCurrentIndex(total);
+      requestAnimationFrame(() => {
+        requestAnimationFrame(() => {
+          setSkipTransition(false);
+          setCurrentIndex(total - 1);
+        });
+      });
+      return;
+    }
+    setSkipTransition(false);
+    setCurrentIndex((prev) => prev - 1);
+  }, [shouldSlide, currentIndex, total]);
 
   useEffect(() => {
     if (!shouldSlide || isPaused || data.autoplay_ms <= 0) return;
@@ -145,10 +131,20 @@ export default function Services({ data }: { data: ServicesSectionData }) {
             <motion.div
               animate={{
                 x: shouldSlide
-                  ? `-${clampedIndex * (100 / cardsPerView)}%`
+                  ? `-${currentIndex * (100 / cardsPerView)}%`
                   : "0%",
               }}
-              transition={{ duration: 0.72, ease: SLIDE_EASE }}
+              transition={
+                skipTransition
+                  ? { duration: 0 }
+                  : { duration: 0.72, ease: SLIDE_EASE }
+              }
+              onAnimationComplete={() => {
+                if (currentIndex >= total) {
+                  setSkipTransition(true);
+                  setCurrentIndex(currentIndex % total);
+                }
+              }}
               drag={shouldSlide ? "x" : false}
               dragConstraints={{ left: 0, right: 0 }}
               dragElastic={0.08}
@@ -157,10 +153,10 @@ export default function Services({ data }: { data: ServicesSectionData }) {
                 shouldSlide ? "touch-pan-y cursor-grab active:cursor-grabbing" : ""
               }`}
             >
-              {items.map((item, idx) => (
+              {loopItems.map((item, idx) => (
                 <div
-                  key={item.id}
-                  className="shrink-0 w-full md:w-1/2 lg:w-1/3 px-3"
+                  key={`${item.id}-${idx}`}
+                  className="shrink-0 w-full md:w-1/2 lg:w-1/4 px-2.5"
                 >
                   <motion.a
                     href={item.link_href}
@@ -176,46 +172,34 @@ export default function Services({ data }: { data: ServicesSectionData }) {
                       delay: idx * 0.05,
                       ease: SLIDE_EASE,
                     }}
-                    whileHover={{ y: -5 }}
-                    className="h-full group bg-white rounded-2xl border border-[#173127]/10 hover:border-[#b89348] shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col overflow-hidden select-none"
+                    className="h-full group bg-white rounded-2xl border border-[#173127]/10 hover:border-[#b89348] transition-colors duration-300 flex flex-col overflow-hidden select-none"
                   >
-                    <div className="relative aspect-[4/3] w-full overflow-hidden bg-[#173127]">
+                    <div className="relative aspect-[5/4] w-full overflow-hidden bg-[#173127]">
                       <Image
                         src={item.image}
                         alt={item.title}
                         fill
                         draggable={false}
-                        sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                        sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 25vw"
                         className="object-cover transition-transform duration-700 group-hover:scale-105"
                       />
-                      <div className="absolute inset-0 bg-gradient-to-t from-[#10241c]/80 via-transparent to-transparent" />
+                      <div className="absolute inset-0 bg-gradient-to-t from-[#10241c] via-[#10241c]/25 to-transparent" />
 
-                      <span className="absolute top-3 left-3 px-2.5 py-0.5 rounded-full bg-[#173127]/85 border border-[#b89348]/45 text-[11px] font-bold text-[#d4af64]">
-                        {item.number}
-                      </span>
-
-                      <span className="absolute top-3 right-3 px-2.5 py-0.5 rounded-full bg-[#f6f4ee]/95 text-[11px] font-bold text-[#173127]">
-                        {item.tag}
-                      </span>
-
-                      <div className="absolute bottom-3 left-3 w-9 h-9 rounded-lg bg-[#173127] border border-[#b89348]/50 text-[#d4af64] flex items-center justify-center group-hover:bg-[#b89348] group-hover:text-[#10241c] transition-colors">
-                        {getCollectionIcon(item.icon)}
-                      </div>
-                    </div>
-
-                    <div className="p-5 flex-1 flex flex-col">
-                      <h3 className="font-serif text-lg sm:text-xl font-semibold text-[#173127] group-hover:text-[#9a7732] transition-colors">
+                      <h3 className="absolute bottom-4 left-4 right-4 font-serif text-xl sm:text-[22px] font-semibold leading-snug text-white">
                         {item.title}
                       </h3>
-                      <p className="mt-2 text-xs sm:text-[13.5px] leading-relaxed text-stone-600 flex-1">
+                    </div>
+
+                    <div className="px-5 py-3.5 flex-1 flex flex-col">
+                      <p className="text-xs sm:text-[13.5px] leading-relaxed text-stone-600 flex-1">
                         {item.description}
                       </p>
 
-                      <div className="mt-4 pt-3 border-t border-stone-100 flex items-center justify-between">
-                        <span className="text-xs font-bold uppercase tracking-wider text-[#173127] group-hover:text-[#9a7732] transition-colors">
+                      <div className="mt-3 flex items-center justify-between">
+                        <span className="text-xs font-bold uppercase tracking-[0.16em] text-[#9a7732]">
                           {item.link_text}
                         </span>
-                        <span className="w-7 h-7 rounded-full border border-[#173127]/20 bg-white text-[#173127] group-hover:bg-[#173127] group-hover:border-[#173127] group-hover:text-[#d4af64] flex items-center justify-center transition-colors">
+                        <span className="w-8 h-8 border border-[#173127]/15 text-[#173127] group-hover:bg-[#173127] group-hover:border-[#173127] group-hover:text-[#d4af64] flex items-center justify-center transition-colors">
                           <ArrowUpRight className="w-3.5 h-3.5" />
                         </span>
                       </div>
@@ -230,14 +214,17 @@ export default function Services({ data }: { data: ServicesSectionData }) {
           {shouldSlide && (
             <div className="mt-7 pt-5 border-t border-[#173127]/10 flex items-center justify-between gap-4">
               <div className="flex items-center gap-2">
-                {Array.from({ length: maxIndex + 1 }).map((_, dotIdx) => {
-                  const isActive = dotIdx === clampedIndex;
+                {items.map((item, dotIdx) => {
+                  const isActive = dotIdx === currentIndex % total;
                   return (
                     <button
-                      key={dotIdx}
+                      key={item.id}
                       type="button"
-                      onClick={() => setCurrentIndex(dotIdx)}
-                      aria-label={items[dotIdx]?.title}
+                      onClick={() => {
+                        setSkipTransition(false);
+                        setCurrentIndex(dotIdx);
+                      }}
+                      aria-label={item.title}
                       className={`h-1.5 rounded-sm transition-all duration-300 cursor-pointer ${
                         isActive
                           ? "w-9 bg-[#173127]"
@@ -248,22 +235,23 @@ export default function Services({ data }: { data: ServicesSectionData }) {
                 })}
               </div>
 
-              <div className="flex items-center gap-2 shrink-0">
+              <div className="flex items-center shrink-0 rounded-full border border-[#173127]/15 bg-white p-1">
                 <motion.button
                   type="button"
                   whileTap={{ scale: 0.94 }}
                   onClick={prevSlide}
                   aria-label={data.prev_aria}
-                  className="w-10 h-10 rounded-sm bg-white border border-[#173127]/20 text-[#173127] hover:bg-[#173127] hover:border-[#173127] hover:text-[#d4af64] flex items-center justify-center shadow-xs transition-colors cursor-pointer"
+                  className="w-9 h-9 rounded-full text-[#173127] hover:bg-[#173127] hover:text-[#d4af64] flex items-center justify-center transition-colors cursor-pointer"
                 >
                   <ArrowLeft className="w-4 h-4" />
                 </motion.button>
+                <span className="mx-1 h-4 w-px bg-[#173127]/15" />
                 <motion.button
                   type="button"
                   whileTap={{ scale: 0.94 }}
                   onClick={nextSlide}
                   aria-label={data.next_aria}
-                  className="w-10 h-10 rounded-sm bg-white border border-[#173127]/20 text-[#173127] hover:bg-[#173127] hover:border-[#173127] hover:text-[#d4af64] flex items-center justify-center shadow-xs transition-colors cursor-pointer"
+                  className="w-9 h-9 rounded-full text-[#173127] hover:bg-[#173127] hover:text-[#d4af64] flex items-center justify-center transition-colors cursor-pointer"
                 >
                   <ArrowRight className="w-4 h-4" />
                 </motion.button>
